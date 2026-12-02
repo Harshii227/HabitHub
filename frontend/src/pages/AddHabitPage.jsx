@@ -25,7 +25,7 @@ export default function AddHabitPage() {
     <Layout>
       <div className="page-header">
         <div>
-          <h1 className="page-title">Create New Habit</h1>
+          <h1 className="page-title">Create New HABIT</h1>
           <p className="page-subtitle">
             Define a clear goal, choose daily or weekly cadence, and start your streak.
           </p>
